@@ -1,0 +1,5 @@
+# Versiones provisionales: ajustar a las de la whitelist de Codabench
+pandas==3.0.5
+scipy==1.18.1
+transformers==5.27.1
+tokenizers
